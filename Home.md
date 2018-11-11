@@ -10,5 +10,6 @@ From https://www.datacamp.com/community/tutorials/python-excel-tutorial
 ```
 python -m pip install -U pip setuptools
 python -m pip install pandas
+python -m pip install xlrd
 python -m pip install xlsxwriter
 ```
