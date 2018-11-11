@@ -5,8 +5,9 @@
 * Visual Studio Code from https://code.visualstudio.com/
 * Python from https://www.python.org/downloads/
 
-## Installing python libraries from
-https://www.datacamp.com/community/tutorials/python-excel-tutorial
+## Installing python libraries
+From https://www.datacamp.com/community/tutorials/python-excel-tutorial
+
 `
 python -m pip install -U pip setuptools
 python -m pip install pandas
